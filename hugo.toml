@@ -1,0 +1,4 @@
+baseURL = 'https://qtf0x.dev/'
+languageCode = 'en-us'
+title = 'My New Hugo Site'
+theme = 'hugo-classic'
