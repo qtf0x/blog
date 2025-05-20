@@ -1,0 +1,70 @@
+/*
+@import url("fonts/IosevkaAile.css");
+@import url("fonts/IosevkaEtoile.css");
+@import url("fonts/IosevkaFixed.css");
+*/
+
+html {
+	/* px means "pixels" */
+	font-size: 62.5%;
+	font-family: Helvetica, Arial, sans-serif;
+}
+
+a,
+a:visited,
+a:hover,
+a:active {
+	/* make links all blue, all the time */
+	color: blue !important;
+}
+
+h1 {
+	/* override browser default styling of h1 element */
+	margin: 0;
+	padding: 20px 0;
+
+	font-size: 60px;
+	text-align: center;
+	/* horizontal offset, vertical offset, blur radius, color */
+	text-shadow: 5px 5px 10px black;
+	color: pink;
+}
+
+h2#nametitle {
+	margin-bottom: 2px;
+}
+
+h4#randtitle {
+	color: gray;
+	margin: 0;
+}
+
+body {
+	max-width: 75rem;
+	/* top/bottom, left/right */
+	margin: 0 auto;
+	/* top, right, bottom, left */
+	padding: 0 20px 20px 20px;
+	font-size: 1.5rem;
+}
+
+img {
+	display: block;
+	margin: 0 auto;
+	/* constrain width to containing element width */
+	max-width: 100%;
+}
+
+.done {
+	color: darkseagreen;
+	text-decoration: line-through solid black 2px;
+}
+
+.listing {
+	width: auto;
+	margin: 0 auto;
+	font-family: "Iosevka Fixed Web";
+	border: 2px solid black;
+	padding: 5px;
+	background-color: lightgrey;
+}
