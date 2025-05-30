@@ -1,3 +1,9 @@
+---
+tite: Notes
+author: Vincent Marias
+date: May 24
+---
+
 # Basic-bitch web development
 
 [MDN](https://developer.mozilla.org/en-US/docs/Learn_web_development)
@@ -14,6 +20,12 @@
 - _Elements_ are enclosed in _tags_, can optionally have _attributes_ inside
   opening tag
 - Void elements (no content or closing tag) do NOT need the closing `/`
+	- But you might want them if the HTML needs to be valid XML
+
+### Syntax
+
+- Each subdirectory of a site can have its own `index.html`
+- Keywords are case-insensitive
 
 ## CSS
 
@@ -63,8 +75,16 @@ the server-side application and the client. That's it.
 - HTML is parsed into in-memory DOM tree.
 - Further <abbr title="HyperText Transfer Protocol">HTTP</abbr> requests for
   external resources will be triggered by parsing elements like `<link>`,
-`<script>`, or `<img>`.
+  `<script>`, or `<img>`.
 - CSS rules are parsed and styles are attached to tree nodes as needed,
   creating the _render tree_
 - JavaScript scripts can also modify the nodes of the render tree
 - The render tree is used to perform graphics rendering ("painting")
+
+```cpp
+#include <print>
+
+int main(int argc, char** argv) {
+	std::print("Hello, world!\n");
+}
+```

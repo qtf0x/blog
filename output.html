@@ -1,0 +1,29 @@
+<h1 id="revamp-orgmode.org-website">Revamp orgmode.org website</h1>
+<p>The <em>beuty</em> of org <strong>must</strong> be shared. <img src="https://upload.wikimedia.org/wikipedia/commons/b/bd/Share_Icon.svg" /></p>
+<h2 id="make-screenshots"><span class="done DONE">DONE</span> Make screenshots</h2>
+<h2 id="restyle-site-css"><span class="done DONE">DONE</span> Restyle Site CSS</h2>
+<p>Go through <a href=":style.scss">stylesheet</a></p>
+<h2 id="check-css-on-main-pages-42"><span class="todo TODO">TODO</span> Check CSS on main pages [42%]</h2>
+<ul>
+<li>[X] Index page</li>
+<li>[X] Quickstart</li>
+<li>[ ] Features</li>
+<li>[ ] Releases</li>
+<li>[X] Install</li>
+<li>[ ] Manual</li>
+<li>[ ] Contribute</li>
+</ul>
+<h1 id="learn-org">Learn Org</h1>
+<p>Org makes easy things trivial and complex things practical.</p>
+<p>You don't need to learn Org before using Org: read the quickstart page and you should be good to go. If you need more, Org will be here for you as well: dive into the manual and join the community!</p>
+<h2 id="feedback">Feedback</h2>
+<h1 id="check-css-minification-ratios">Check CSS minification ratios</h1>
+<div class="sourceCode" id="cb1"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true"></a><span class="im">from</span> pathlib <span class="im">import</span> Path</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true"></a>cssRatios <span class="op">=</span> []</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true"></a><span class="cf">for</span> css_min <span class="kw">in</span> Path(<span class="st">&quot;resources/style&quot;</span>).glob(<span class="st">&quot;*.min.css&quot;</span>):</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true"></a>    css <span class="op">=</span> css_min.with_suffix(<span class="st">&#39;&#39;</span>).with_suffix(<span class="st">&#39;.css&#39;</span>)</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true"></a>    cssRatios.append([css.name,</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true"></a>    <span class="st">&quot;</span><span class="sc">{:.0f}</span><span class="st">% minified (</span><span class="sc">{:4.1f}</span><span class="st"> KiB)&quot;</span>.<span class="bu">format</span>( <span class="dv">100</span> <span class="op">*</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true"></a>        css_min.stat().st_size <span class="op">/</span> css.stat().st_size,</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true"></a>        css_min.stat().st_size <span class="op">/</span> <span class="dv">1000</span>)])</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true"></a><span class="cf">return</span> cssRatios</span></code></pre></div>

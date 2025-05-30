@@ -1,16 +1,19 @@
-function Equilikely(a, b) {
-	console.assert(a <= b, a, b);
-	return a + Math.floor((b - a + 1) * Math.random());
-}
-
 const phrases = [
-		 "Progamer [<i>sic</i>]",
-		 "Non-Newtonian gender fluid",
-		 "Script kitty",
-		 "Existence precedes essence",
+		 "progamer [<i>sic</i>]",
+		 "non-Newtonian gender fluid",
+		 "script kitty :3",
+		 "existence precedes essence",
 		 "I'm on duck tales",
-		 "Linked lists aren't real",
+		 "linked lists aren't real",
 		 "FFT: Fast Fourier Transgender",
+		 "tomorrow isn't promised.",
+		 "sleep is for the weak (me)",
+		 "I use Arch, btw (these statements may be false or misleading)",
+		 "trans rights are human rights",
+		 "although of course you end up becoming yourself",
+		 "c++utie",
+		 "self-loathing narcissist",
+		 "Weird Al is here. The only escape is living in an Amish Paradise",
 		]
-let randTitle = document.querySelector("h4#randtitle");
-randTitle.innerHTML = phrases[Equilikely(0, phrases.length - 1)];
+let randTitle = document.querySelector("#randtitle");
+randTitle.innerHTML = "// " + phrases[Math.floor(phrases.length * Math.random())];
