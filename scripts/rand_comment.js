@@ -15,5 +15,5 @@ const phrases = [
 		 "self-loathing narcissist",
 		 "Weird Al is here. The only escape is living in an Amish Paradise",
 		]
-let randTitle = document.querySelector("#randtitle");
+let randTitle = document.querySelector("#randcomment");
 randTitle.innerHTML = "// " + phrases[Math.floor(phrases.length * Math.random())];
