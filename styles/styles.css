@@ -1,13 +1,9 @@
-/*
-@import url("fonts/IosevkaAile.css");
-@import url("fonts/IosevkaEtoile.css");
-@import url("fonts/IosevkaFixed.css");
-*/
-
 html {
-	/* px means "pixels" */
-	font-size: 62.5%;
 	font-family: Helvetica, Arial, sans-serif;
+}
+
+#title-block-header {
+	display: none;
 }
 
 a,
@@ -30,7 +26,7 @@ h1 {
 	color: pink;
 }
 
-h2#nametitle {
+h2 {
 	margin-bottom: 2px;
 }
 
@@ -46,6 +42,7 @@ body {
 	/* top, right, bottom, left */
 	padding: 0 20px 20px 20px;
 	font-size: 1.5rem;
+	background-color: #f0b6d5;
 }
 
 img {
