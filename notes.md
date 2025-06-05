@@ -21,16 +21,61 @@ date: 06/04/2025
 ## HTML
 
 - Structures page content as a tree called the Document Object Model (DOM)
-- `<!doctype html>` just tells browser to follow standards
+- `<!doctype html>` just tells browser to follow standards (or it used to - now
+  it doesn't really do anything, just required for historical reasons)
 - _Elements_ are enclosed in _tags_, can optionally have _attributes_ inside
   opening tag
-- Void elements (no content or closing tag) do NOT need the closing `/`
+- __Void elements__ (no content or closing tag) do NOT need the closing `/`
 	- But you might want them if the HTML needs to be valid XML
+    - Used to insert/embed something on the page
 
-### Syntax
+### [Syntax](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Basic_HTML_syntax)
 
 - Each subdirectory of a site can have its own `index.html`
-- Keywords are case-insensitive
+- Keywords are case-insensitive, but best practice is all lowercase
+
+- Attributes are given in a space-separated list of `attribute="value"` pairs
+    - Some are required (e.g., `src` in `<img>`)
+- Boolean attributes ignore _any_ provided value and act as simple toggles
+    - To comply with the spec, use `attribute`, `attribute=""` or
+      `attribute="attribute"`
+- Always wrap attribute values in quotes
+    - Can use single or double, or nest to escape the other (just like Python)
+
+Basic HTML page layout:
+```html
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <title>My test page</title>
+  </head>
+  <body>
+    <p>This is my page</p>
+  </body>
+</html>
+```
+
+- Everything but the doctype is contained in the `<html>` element, or "root
+  element."
+- The `<head>` element contains everything that isn't content for the page
+- The `<body>` element contains _all_ content to display on the page
+
+- All whitespace sequences are reduced to a single space when rendering a page
+    - But if you use JS to access `innerHTML` of an element, whitespace is
+      __preserved__
+
+You __only__ need to escape these symbols:
+
+| Literal character | Character reference |
+| :---------------: | :-----------------: |
+| <                 | `&lt;`              |
+| >                 | `&gt;`              |
+| "                 | `&quot;`            |
+| '                 | `&apos;`            |
+| &                 | `&amp;`             |
+
+- Write __comments__ as `<!-- Hello, world! -->`
 
 ## CSS
 
