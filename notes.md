@@ -1,16 +1,21 @@
 ---
 tite: Notes
 author: Vincent Marias
-date: May 24
+date: 06/04/2025
 ---
 
 # Basic-bitch web development
 
 [MDN](https://developer.mozilla.org/en-US/docs/Learn_web_development)
+
 [Accessibility recommendations](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility/Multimedia)
+
 [The DOM](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model)
+
 [DOM API](https://developer.mozilla.org/en-US/docs/Web/API/HTML_DOM_API)
+
 [Web Storage API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API)
+
 [Inspiration from Elias Daler](https://edw.is/about-this-website/)
 
 ## HTML
@@ -80,11 +85,3 @@ the server-side application and the client. That's it.
   creating the _render tree_
 - JavaScript scripts can also modify the nodes of the render tree
 - The render tree is used to perform graphics rendering ("painting")
-
-```cpp
-#include <print>
-
-int main(int argc, char** argv) {
-	std::print("Hello, world!\n");
-}
-```
