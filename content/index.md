@@ -21,5 +21,10 @@ Nothing I've ever written or ever will write was generated, in part or in
 whole, by AI tools. Do not put any of my work on GitHub or otherwise feed it to
 AI, or else I'll get, like, really upset :<
 
-All of my projects are duplicated on [Codeberg](https://codeberg.org/qtf0x/)
-and [git.gay](https://git.gay/qtf0x/).
+All of my projects are duplicated on [git.gay](https://git.gay/qtf0x/) and
+[Codeberg](https://codeberg.org/qtf0x/). Go look at my code. Gaze upon its
+glory!
+
+This website is a work in progress, and there isn't much here yet. For now you
+can check out some of my projects or ways to conact me on the sidebar. Come
+back for updates!
