@@ -14,6 +14,7 @@ const phrases = [
 		 "c++utie",
 		 "self-loathing narcissist",
 		 "Weird Al is here. The only escape is living in an Amish Paradise",
+		 "Flip it! We'll blit it live!",
 		]
 let randTitle = document.querySelector("#randcomment");
 if (randTitle) {
