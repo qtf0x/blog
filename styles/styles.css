@@ -52,6 +52,7 @@ img {
 }
 
 aside {
+	display: flex;
 	padding-left: 0.5rem;
 	margin-left: 0.5rem;
 	width: 15%;
@@ -59,7 +60,7 @@ aside {
 }
 
 .main {
-	max-width: 60%;
+	max-width: 900px;
 	padding-left: 0.5rem;
 	margin-left: 24%;
 	font-size: 150%;
