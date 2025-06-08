@@ -16,7 +16,7 @@ const phrases = [
 		 "Weird Al is here. The only escape is living in an Amish Paradise",
 		 "Flip it! We'll blit it live!",
 		]
-let randTitle = document.querySelector("#randcomment");
+let randTitle = document.querySelector("#rand-comment");
 if (randTitle) {
 	randTitle.innerHTML = "<code>// " + phrases[Math.floor(phrases.length * Math.random())] + "</code>";
 }
