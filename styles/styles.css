@@ -1,5 +1,6 @@
 html {
 	font-family: Helvetica, Arial, sans-serif;
+	background-color: #f0b6d5;
 }
 
 #title-block-header {
@@ -14,35 +15,33 @@ a:active {
 	color: blue !important;
 }
 
-h1 {
-	/* override browser default styling of h1 element */
-	margin: 0;
-	padding: 20px 0;
-
-	font-size: 60px;
-	text-align: center;
-	/* horizontal offset, vertical offset, blur radius, color */
-	text-shadow: 5px 5px 10px black;
-	color: pink;
-}
-
-h2 {
-	margin-bottom: 2px;
-}
-
-h4#randcomment {
+h3#randcomment {
 	color: gray;
 	margin: 0;
 }
 
-body {
-	max-width: 75rem;
-	/* top/bottom, left/right */
-	margin: 0 auto;
-	/* top, right, bottom, left */
-	padding: 0 20px 20px 20px;
-	font-size: 1.5rem;
-	background-color: #f0b6d5;
+/*body {*/
+/*	max-width: 1200px;*/
+/*	/* top/bottom, left/right */
+/*	margin: 0 auto;*/
+/*	/* top, right, bottom, left */
+/*	padding: 0 20px 20px 20px;*/
+/*	font-size: 1.5rem;*/
+/*	background-color: #f0b6d5;*/
+/*}*/
+
+img#profile {
+	width: 100%;
+	height: 100%;
+}
+
+h2 strong {
+	font-size: 70%;
+	opacity: 0.5;
+}
+
+h2#name {
+	margin-bottom: 0;
 }
 
 img {
@@ -52,16 +51,25 @@ img {
 	max-width: 100%;
 }
 
-.done {
-	color: darkseagreen;
-	text-decoration: line-through solid black 2px;
+aside {
+	padding-left: 0.5rem;
+	margin-left: 0.5rem;
+	width: 15%;
+	float: left;
 }
 
-.listing {
-	width: auto;
-	margin: 0 auto;
-	font-family: "Iosevka Fixed Web";
-	border: 2px solid black;
-	padding: 5px;
-	background-color: lightgrey;
+.main {
+	max-width: 60%;
+	padding-left: 0.5rem;
+	margin-left: 24%;
+	font-size: 150%;
+}
+
+nav {
+	font-size: 150%;
+}
+
+ul.no-bullets {
+	list-style-type: none;
+	padding: 0;
 }

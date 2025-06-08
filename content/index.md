@@ -5,7 +5,6 @@ date: 06/05/2025
 ---
 
 ## Hi, I'm Vincent
-<h4 id="randcomment"><code>//</code></h4>
 
 I'm a (computer-|math-|philosophy-|music-)nerd and advocate of free ([as in
 freedom](https://www.gnu.org/philosophy/free-sw.en.html)) software. I like to
