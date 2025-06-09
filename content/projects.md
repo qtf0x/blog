@@ -1,4 +1,10 @@
-## Some of my projects
+---
+title: Projects
+author: Vincent Marias
+date: 06/09/2025
+---
+
+## Some of my projects{class="article-title"}
 
 ### [VixEn](https://git.gay/qtf0x/vixen/) 🦊
 
@@ -32,7 +38,7 @@ development class.
 
 - Uses the popular [GameMaker](https://gamemaker.io/en/) engine, Daniel's
   artwork, and our combined programming efforts
-- Custom "trumpet-based" physics and collision detection written to inspire
+- Custom "trumpet-based" physics and collision detection designed to inspire
   equal parts whimsy and frustration >:3
 - Fully agile-driven team development process (task board, backlogs, standups,
   design documents, etc.)

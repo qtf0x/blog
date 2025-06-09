@@ -1,12 +1,14 @@
 ---
-title: Vincent Marias
+title: About me
 author: Vincent Marias
 date: 06/05/2025
 ---
 
-## Hi, I'm Vincent
-
----
+<style>
+.title {
+    display: block;
+}
+</style>
 
 I'm a (computer-|math-|philosophy-|music-)nerd and advocate of free ([as in
 freedom](https://www.gnu.org/philosophy/free-sw.en.html)) software. I like to

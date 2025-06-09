@@ -1,5 +1,5 @@
 ---
-title: Vincent Marias
+title: ast.dev
 author: Vincent Marias
 date: 06/07/2025
 ---
@@ -8,7 +8,7 @@ date: 06/07/2025
 
 [About this website](about-this-website.html)
 
-## Projects
+## [Projects](projects.html)
 
 ## Articles
 
