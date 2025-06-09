@@ -20,6 +20,7 @@ if output_path.exists():
 output_path.mkdir()
 
 mathjax_link = "https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"
+syntax_style = "monochrome"
 
 styles_path = Path("styles/styles.css")
 assert styles_path.exists(), "Could not find stylesheet!"
@@ -36,7 +37,7 @@ for md_file in Path(content_path).rglob("*.md"):
     html_file = output_path.joinpath(f'{Path(md_file.name).stem}.html')
     print(f'Processing {html_file}')
 
-    proc = subprocess.run([pandoc_bin, f'--mathjax="{mathjax_link}"', '-c', styles_path, '-B', head_frag_path, '-A', foot_frag_path, '-H', meta_frag_path, '-s', f'{str(md_file)}', '-o', html_file], stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+    proc = subprocess.run([pandoc_bin, '--highlight-style', syntax_style, f'--mathjax="{mathjax_link}"', '-c', styles_path, '-B', head_frag_path, '-A', foot_frag_path, '-H', meta_frag_path, '-s', f'{str(md_file)}', '-o', html_file], stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
     print(proc.stdout.decode('utf-8'))
 
 print("Copying assets...")

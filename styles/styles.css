@@ -2,13 +2,21 @@ html {
 	font-size: 74%;
 }
 
+main {
+	flex: 1;
+}
+
 body {
+	display: flex;
+	flex-direction: column;
+
 	font-size: 1.5rem;
 	font-family: Helvetica, Arial, sans-serif;
 	margin: 0 auto;
 	padding: 0 16px;
 	line-height: 1.5;
 	max-width: 75rem;
+	min-height: 100vh;
 	color: #c0caf5;
 	background-color: #16161f;
 }
@@ -26,25 +34,47 @@ body:before {
 	opacity: 0.05;
 }
 
-#title-block-header {
+footer {
+	min-height: 50px;
+	margin: 1.5rem;
+}
+
+.title,
+.author,
+.date {
 	display: none;
+	margin: 0;
+}
+
+.article-title {
+	margin: 0;
+}
+
+h1 {
+	font-size: 1.5em;
 }
 
 a,
-a:visited,
-a:active {
+a:visited {
 	/* make links all lavender, all the time */
 	color: #bf98cd !important;
 	text-decoration: none;
 }
-a:hover {
+a:hover,
+a:active {
 	color: #bf98cd !important;
 	text-decoration: underline;
 }
+a:hover.no-decorate,
+a:active.no-decorate {
+	text-decoration: none;
+}
 
 header#banner {
-	margin: 25px 0;
+	margin-top: 12.5px;
+	margin-bottom: 25px;
 	line-height: 1;
+	min-height: 50px;
 }
 
 #banner-name {
@@ -53,4 +83,34 @@ header#banner {
 
 #rand-comment {
 	color: gray;
+}
+
+div.sourceCode {
+	border: 1px solid #c0caf5;
+	background-color: #16161f;
+}
+
+pre {
+	padding: 1.5rem;
+}
+
+.badge-container {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 8px;
+	margin: 8px;
+}
+
+.badge-container img {
+	width: 88px;
+	height: 31px;
+}
+
+a img {
+	display: block;
+}
+
+img {
+	max-width: 100%;
 }
