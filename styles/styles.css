@@ -114,3 +114,9 @@ a img {
 img {
 	max-width: 100%;
 }
+
+.float-left {
+	float: left;
+	margin-bottom: 1.5rem;
+	margin-right: 1.5rem;
+}
