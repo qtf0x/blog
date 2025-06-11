@@ -4,7 +4,7 @@ author: Vincent Marias
 date: 06/09/2025
 ---
 
-## Some of my projects{class="article-title"}
+## Some of my projects (see the rest [here](https://git.gay/qtf0x/)!) {class="article-title"}
 
 ### [VixEn](https://git.gay/qtf0x/vixen/) 🦊
 
