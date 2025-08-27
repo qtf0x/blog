@@ -1,7 +1,6 @@
 ---
-tite: Notes
 author: Vincent Marias
-date: 06/04/2025
+date: 06/05/2025
 ---
 
 # Basic-bitch web development
@@ -76,6 +75,35 @@ You __only__ need to escape these symbols:
 | &                 | `&amp;`             |
 
 - Write __comments__ as `<!-- Hello, world! -->`
+
+### [Metadata](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Webpage_metadata)
+
+`<title>`: Defines the title for the overall document.
+
+- Used by the browser for naming tabs and bookmarks, and by search engines in
+  search results.
+
+`<meta charset="utf-8" />`: Character set. Just use UTF-8.
+
+Some meta elements are even more abstract:
+`<meta name="description" content="This page is awesome!" />`: This description
+is used by search engines, for displaying results and extracting keywords.
+
+- There is also a `keywords` meta element, which is __ignored__ by search
+  engines since it's so easy to spam.
+
+`<link rel="icon" href="favicon.ico" type="image/x-icon" />`: Add an icon to
+the page that the browser can use.
+
+`<link rel="stylesheet" href="my-css-file.css" />`: Add a stylesheet for
+styling the page.
+
+`<script src="my-js-file.js" defer></script>`: Add a script that can modify the
+DOM of the page.
+
+- Use `defer` boolean attribute in the `<script>` element to guarantee the HTML
+  is all loaded _before_ the script is run. This will prevent errors if the
+script tries to access parts of the DOM that aren't loaded yet.
 
 ## CSS
 
