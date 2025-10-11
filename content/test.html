@@ -1,0 +1,163 @@
+<div id="preamble">
+<div class="sectionbody">
+<div class="paragraph">
+<p>A paragraph with <strong>bold</strong> and <em>italic</em> text.
+You can also use <code>monospace</code> for code snippets.</p>
+</div>
+<div class="paragraph">
+<p>This is a second paragraph. Note the blank line separating the paragraphs.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_first_level_heading">1. First Level Heading</h2>
+<div class="sectionbody">
+<div class="sect2">
+<h3 id="_second_level_heading">1.1. Second Level Heading</h3>
+<div class="paragraph">
+<p>A link to the <a href="https://docs.asciidoctor.org/">Asciidoctor documentation</a>.</p>
+</div>
+<div class="imageblock">
+<div class="content">
+<img src="images/example-image.png" alt="An example image" width="600"/>
+</div>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Unordered list item 1</p>
+</li>
+<li>
+<p>Unordered list item 2</p>
+<div class="ulist">
+<ul>
+<li>
+<p>Nested unordered list item</p>
+</li>
+</ul>
+</div>
+</li>
+<li>
+<p>Unordered list item 3</p>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>Ordered list item 1</p>
+</li>
+<li>
+<p>Ordered list item 2</p>
+<div class="olist loweralpha">
+<ol class="loweralpha" type="a">
+<li>
+<p>Nested ordered list item</p>
+</li>
+</ol>
+</div>
+</li>
+<li>
+<p>Ordered list item 3</p>
+</li>
+</ol>
+</div>
+</li>
+</ul>
+</div>
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 25%;"/>
+<col style="width: 25%;"/>
+<col style="width: 50%;"/>
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-left valign-top">Heading 1</th>
+<th class="tableblock halign-left valign-top">Heading 2</th>
+<th class="tableblock halign-left valign-top">Heading 3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Data 1.1</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Data 1.2</p></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>Data 1.3</p>
+</div></div></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Data 2.1</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Data 2.2</p></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="ulist">
+<ul>
+<li>
+<p>Nested list item in a table cell</p>
+</li>
+<li>
+<p>Another nested item</p>
+</li>
+</ul>
+</div></div></td>
+</tr>
+</tbody>
+</table>
+<div class="admonitionblock caution">
+<table>
+<tr>
+<td class="icon">
+<div class="title">Caution</div>
+</td>
+<td class="content">
+This is an admonition block, useful for drawing attention to important information.
+</td>
+</tr>
+</table>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlight"><code class="language-ruby" data-lang="ruby">def hello_world
+  puts "Hello, AsciiDoc!"
+end</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>A cross-reference to <a href="#_second_level_heading">the second level heading</a>.</p>
+</div>
+<div class="paragraph">
+<p>The hail-and-rainbow protocol can be initiated at five levels:</p>
+</div>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>double<sup class="footnote">[<a id="_footnoteref_1" class="footnote" href="#_footnotedef_1" title="View footnote.">1</a>]</sup></p>
+</li>
+<li>
+<p>tertiary</p>
+</li>
+<li>
+<p>supernumerary</p>
+</li>
+<li>
+<p>supermassive</p>
+</li>
+<li>
+<p>apocalyptic</p>
+</li>
+</ol>
+</div>
+<div class="paragraph">
+<p>A bold statement!<sup class="footnote" id="_footnote_disclaimer">[<a id="_footnoteref_2" class="footnote" href="#_footnotedef_2" title="View footnote.">2</a>]</sup></p>
+</div>
+<div class="paragraph">
+<p>Another outrageous statement.<sup class="footnoteref">[<a class="footnote" href="#_footnotedef_2" title="View footnote.">2</a>]</sup></p>
+</div>
+</div>
+</div>
+</div>
+<div id="footnotes">
+<hr/>
+<div class="footnote" id="_footnotedef_1">
+<a href="#_footnoteref_1">1</a>. The double hail-and-rainbow level makes my toes tingle.
+</div>
+<div class="footnote" id="_footnotedef_2">
+<a href="#_footnoteref_2">2</a>. Opinions are my own.
+</div>
+</div>

@@ -33,7 +33,7 @@ meta_frag_path = Path("fragments/meta.html")
 assert meta_frag_path.exists(), "Meta fragment not found!"
 # -----------------------------------------------------------------------------
 
-for md_file in Path(content_path).rglob("*.md"):
+for md_file in Path(content_path).rglob("*.adoc"):
     html_file = output_path.joinpath(f'{Path(md_file.name).stem}.html')
     print(f'Processing {html_file}')
 

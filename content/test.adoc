@@ -1,0 +1,64 @@
+= Document Title
+Author Name <author@example.com>
+v1.0, 2025-09-10: Initial Draft
+
+:toc:
+:imagesdir: images
+:homepage: https://asciidoc.org
+
+A paragraph with *bold* and _italic_ text.
+You can also use `monospace` for code snippets.
+
+This is a second paragraph. Note the blank line separating the paragraphs.
+
+== First Level Heading
+
+=== Second Level Heading
+
+A link to the https://docs.asciidoctor.org/[Asciidoctor documentation].
+
+image::example-image.png[An example image, width=600]
+
+* Unordered list item 1
+* Unordered list item 2
+** Nested unordered list item
+* Unordered list item 3
+
+. Ordered list item 1
+. Ordered list item 2
+.. Nested ordered list item
+. Ordered list item 3
+
+[cols="2,2,4a", options="header"]
+|===
+| Heading 1 | Heading 2 | Heading 3
+| Data 1.1 | Data 1.2 | Data 1.3
+| Data 2.1 | Data 2.2 |
+* Nested list item in a table cell
+* Another nested item
+|===
+
+CAUTION: This is an admonition block, useful for drawing attention to important information.
+
+[source,ruby]
+----
+def hello_world
+  puts "Hello, AsciiDoc!"
+end
+----
+
+// This is a comment and will not be rendered in the output.
+
+A cross-reference to <<_second_level_heading,the second level heading>>.
+
+The hail-and-rainbow protocol can be initiated at five levels:
+
+. doublefootnote:[The double hail-and-rainbow level makes my toes tingle.]
+. tertiary
+. supernumerary
+. supermassive
+. apocalyptic
+
+A bold statement!footnote:disclaimer[Opinions are my own.]
+
+Another outrageous statement.footnote:disclaimer[]
